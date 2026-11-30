@@ -1,0 +1,54 @@
+{
+  "city": "Demo Nagar",
+  "city_hi": "डेमो नगर",
+  "routes": {
+    "pothole": {
+      "officer": "Executive Engineer (Roads)",
+      "dept": "Public Works Department",
+      "office": "PWD Office, Civil Lines",
+      "officer_hi": "कार्यपालक अभियंता (सड़क)",
+      "dept_hi": "लोक निर्माण विभाग",
+      "office_hi": "पीडब्ल्यूडी कार्यालय, सिविल लाइंस"
+    },
+    "streetlight": {
+      "officer": "Assistant Engineer (Electrical)",
+      "dept": "Electrical Department",
+      "office": "Municipal Office",
+      "officer_hi": "सहायक अभियंता (विद्युत)",
+      "dept_hi": "विद्युत विभाग",
+      "office_hi": "नगर निगम कार्यालय"
+    },
+    "water_supply": {
+      "officer": "Junior Engineer (Water Supply)",
+      "dept": "Water Supply Department",
+      "office": "Jal Bhawan",
+      "officer_hi": "कनिष्ठ अभियंता (जल आपूर्ति)",
+      "dept_hi": "जल आपूर्ति विभाग",
+      "office_hi": "जल भवन"
+    },
+    "garbage": {
+      "officer": "Sanitary Inspector",
+      "dept": "Solid Waste Management",
+      "office": "Sanitation Office",
+      "officer_hi": "स्वच्छता निरीक्षक",
+      "dept_hi": "ठोस अपशिष्ट प्रबंधन",
+      "office_hi": "स्वच्छता कार्यालय"
+    },
+    "drainage": {
+      "officer": "Executive Engineer (Drainage)",
+      "dept": "Drainage and Sewerage Department",
+      "office": "Municipal Office",
+      "officer_hi": "कार्यपालक अभियंता (जल निकासी)",
+      "dept_hi": "जल निकासी एवं सीवरेज विभाग",
+      "office_hi": "नगर निगम कार्यालय"
+    },
+    "other": {
+      "officer": "Ward Officer",
+      "dept": "Municipal Grievance Cell",
+      "office": "Municipal Office",
+      "officer_hi": "वार्ड अधिकारी",
+      "dept_hi": "नगर शिकायत प्रकोष्ठ",
+      "office_hi": "नगर निगम कार्यालय"
+    }
+  }
+}

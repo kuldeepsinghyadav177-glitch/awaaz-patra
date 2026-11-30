@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Awaaz Patra</title>
+<style>
+:root{--bg:#f4f6fa;--card:#fff;--ink:#14213d;--mut:#586178;--line:#d3d9e6;--red:#c8102e;--redt:#fff;--ph:#fff0a8;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1424;--card:#182039;--ink:#eef1f8;--mut:#a5afc6;--line:#2d3757;--red:#ff5a73;--redt:#1a0409;--ph:#5c4e00;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1424;--card:#182039;--ink:#eef1f8;--mut:#a5afc6;--line:#2d3757;--red:#ff5a73;--redt:#1a0409;--ph:#5c4e00;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:22px/1.55 system-ui,"Noto Sans Devanagari","Nirmala UI","Mangal",sans-serif}
+main{max-width:640px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:36px;margin:8px 0 0;letter-spacing:.2px}.sub{margin:2px 0 20px;color:var(--mut)}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.q{font-size:28px;font-weight:650;margin:0 0 16px;line-height:1.4}
+.note{color:var(--mut);font-size:19px;margin:12px 0 0}
+.btn{display:block;width:100%;min-height:72px;margin:10px 0;border-radius:12px;border:2px solid var(--red);background:transparent;color:var(--ink);font:inherit;font-size:24px;font-weight:650;cursor:pointer}
+.btn.red{background:var(--red);color:var(--redt)}
+.btn:focus-visible,.mic:focus-visible,textarea:focus-visible,input:focus-visible,.chip:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.mic{display:block;margin:6px auto 4px;width:132px;height:132px;border-radius:50%;border:0;background:var(--red);color:var(--redt);cursor:pointer}
+.mic.on{animation:pulse 1.2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(200,16,46,.5)}100%{box-shadow:0 0 0 28px rgba(200,16,46,0)}}
+@media (prefers-reduced-motion:reduce){.mic.on{animation:none;outline:4px solid var(--ink)}}
+#st{text-align:center;min-height:26px}
+textarea,input{width:100%;font:inherit;font-size:24px;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:10px;padding:12px;margin:8px 0}
+.chips{margin-top:14px}.chip{display:block;width:100%;text-align:left;font:inherit;font-size:20px;color:var(--ink);background:transparent;border:1px dashed var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;cursor:pointer}
+dl{margin:0 0 8px}dt{color:var(--mut);font-size:18px}dd{margin:0 0 10px;font-weight:650}
+.em{background:var(--red);color:var(--redt);padding:12px;border-radius:10px;font-weight:650;margin-bottom:14px}
+#letter{background:#fff;color:#111;border:1px solid var(--line);border-radius:6px;padding:22px;margin:14px 0;font:21px/1.65 "Noto Serif Devanagari",Georgia,"FreeSerif",serif}
+#letter p{margin:0 0 14px}#letter p:first-child{text-align:right;font-size:15px;color:#444}#letter p:nth-child(3){font-weight:700}#letter p:last-child{font-size:12px;color:#777;border-top:1px solid #ccc;padding-top:6px}
+mark{background:var(--ph);color:inherit;padding:0 2px;border-radius:3px}#letter mark{background:#fff0a8}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media (max-width:480px){.two{grid-template-columns:1fr}}
+.btn.lang{min-height:92px;font-size:30px}
+.btn.lsay{display:flex;align-items:center;justify-content:center;gap:12px;min-height:72px;font-size:24px}
+.q:focus{outline:none}
+.pad{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}.pad .btn{margin:0;font-size:32px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}.grid2 .btn{margin:0}.mlbl{text-align:center;margin:4px 0 0;font-weight:650}.big{font-size:44px!important;text-align:center;letter-spacing:8px}
+@page{margin:2cm}
+@media print{body *{visibility:hidden}#letter,#letter *{visibility:visible}#letter{position:absolute;left:0;top:0;width:100%;border:0;padding:0;font-size:12pt}#letter mark{background:none}}
+</style></head><body><main>
+<h1>Awaaz Patra</h1><p class="sub">आवाज़ पत्र: बोलिए, शिकायत का पत्र पाइए</p>
+
+<section id="s-lang">
+<p class="q">अपनी भाषा चुनिए। Please choose your language.</p>
+<button class="btn lsay" onclick="sayLang()"><svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg><span>सुनिए / Listen</span></button>
+<button class="btn red lang" lang="hi" onclick="setLang('hi')">हिंदी</button>
+<button class="btn red lang" lang="en" onclick="setLang('en')">English</button>
+<p class="note" lang="hi">गोपनीयता: यह पेज कुछ भी सेव नहीं करता। आपकी आवाज़ आपके ब्राउज़र की स्पीच सेवा तक जा सकती है। चाहें तो लिखकर भी बता सकते हैं। पत्र सिर्फ़ ड्राफ़्ट है, भेजने से पहले जाँच लीजिए।</p>
+<p class="note" lang="en">Privacy: this page stores nothing. Your browser’s speech service may process your voice. You can always type instead. Letters are drafts for you to check before sending.</p>
+</section>
+
+<section id="s-in" hidden>
+<p class="q" id="q"></p>
+<button class="mic" id="mic" onclick="listen()" aria-label="Microphone"><svg viewBox="0 0 24 24" width="64" height="64" fill="currentColor"><path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V22h2v-3.1A7 7 0 0 0 19 12h-2z"/></svg></button>
+<p class="mlbl" id="miclbl"></p>
+<p class="note" id="st" role="status"></p>
+<textarea id="ans" rows="3" aria-label="Your words"></textarea>
+<div id="pad" class="pad" hidden></div>
+<div id="durs" class="grid2" hidden></div>
+<button class="btn red" id="go" onclick="submitAns()"></button>
+<button class="btn" id="skip" onclick="skip()" hidden></button>
+<div class="chips" id="samples"><p class="note">Try a sample / नमूना चुनिए:</p>
+<button class="chip" onclick="sample(this)">Meri gali mein do mahine se gadda hai, kal ek bachcha gir gaya.</button>
+<button class="chip" onclick="sample(this)">हमारे मोहल्ले में पिछले एक हफ्ते से पानी नहीं आ रहा है। मैं वार्ड नंबर 7 में गांधी चौक के पास रहता हूँ।</button>
+<button class="chip" onclick="sample(this)">The streetlight near the Shiv Mandir on Station Road has been broken for three weeks. It is very dark at night.</button></div>
+<p class="note">Wispr Flow: click in the box above, hold your Wispr Flow shortcut and speak.</p>
+<button class="btn" onclick="show('s-lang')">भाषा बदलें / Change language</button>
+</section>
+
+<section id="s-ok" hidden>
+<div class="em" id="em" hidden></div>
+<p class="q" id="okq"></p><dl id="sum"></dl>
+<div class="two"><button class="btn red" id="yes" onclick="yes()"></button><button class="btn" id="no" onclick="ask('c')"></button></div>
+</section>
+
+<section id="s-cf" hidden>
+<p class="note" id="cfl"></p>
+<p class="q" id="cfv" style="font-size:42px"></p>
+<p class="q" id="cfq"></p>
+<div class="two"><button class="btn red" id="cfy" onclick="cfYes()"></button><button class="btn" id="cfn" onclick="cfNo()"></button></div>
+</section>
+
+<section id="s-chg" hidden>
+<p class="q" id="chq"></p>
+<div id="chl"></div>
+<button class="btn" id="chback" onclick="show('s-let')"></button>
+</section>
+
+<section id="s-let" hidden>
+<label for="nm" class="note" id="nml"></label>
+<input id="nm" oninput="render()">
+<button class="btn" id="nmic" onclick="dictate('nm')"></button>
+<p class="note" id="dst" role="status"></p>
+<label for="ph" class="note" id="phl"></label>
+<input id="ph" inputmode="none" readonly>
+<div id="padp" class="pad"></div>
+<div id="letter" contenteditable="true" aria-label="Letter"></div>
+<p class="note" id="ln"></p>
+<button class="btn red" id="cmic" onclick="cmdListen()"></button>
+<p class="note" id="cst" role="status"></p>
+<div class="two"><button class="btn" id="chb" onclick="doChange()"></button><button class="btn red" onclick="doSend()" id="pdf"></button></div>
+<div class="two"><button class="btn" onclick="readBack()" id="rd"></button><button class="btn" onclick="show('s-lang')" id="re"></button></div>
+</section>
+</main>
+<script type="application/json" id="routes">{"city":"Demo Nagar","city_hi":"डेमो नगर","routes":{"pothole":{"officer":"Executive Engineer (Roads)","dept":"Public Works Department","office":"PWD Office, Civil Lines","officer_hi":"कार्यपालक अभियंता (सड़क)","dept_hi":"लोक निर्माण विभाग","office_hi":"पीडब्ल्यूडी कार्यालय, सिविल लाइंस"},"streetlight":{"officer":"Assistant Engineer (Electrical)","dept":"Electrical Department","office":"Municipal Office","officer_hi":"सहायक अभियंता (विद्युत)","dept_hi":"विद्युत विभाग","office_hi":"नगर निगम कार्यालय"},"water_supply":{"officer":"Junior Engineer (Water Supply)","dept":"Water Supply Department","office":"Jal Bhawan","officer_hi":"कनिष्ठ अभियंता (जल आपूर्ति)","dept_hi":"जल आपूर्ति विभाग","office_hi":"जल भवन"},"garbage":{"officer":"Sanitary Inspector","dept":"Solid Waste Management","office":"Sanitation Office","officer_hi":"स्वच्छता निरीक्षक","dept_hi":"ठोस अपशिष्ट प्रबंधन","office_hi":"स्वच्छता कार्यालय"},"drainage":{"officer":"Executive Engineer (Drainage)","dept":"Drainage and Sewerage Department","office":"Municipal Office","officer_hi":"कार्यपालक अभियंता (जल निकासी)","dept_hi":"जल निकासी एवं सीवरेज विभाग","office_hi":"नगर निगम कार्यालय"},"other":{"officer":"Ward Officer","dept":"Municipal Grievance Cell","office":"Municipal Office","officer_hi":"वार्ड अधिकारी","dept_hi":"नगर शिकायत प्रकोष्ठ","office_hi":"नगर निगम कार्यालय"}}}</script>
+<script>
+var lang="en",D=null,mode="c",Q=[],fails=0,rec=null,lastCancel=0,changing=false,sayTok=0,cf=0,cfDone={},CF=null,ref="AP-"+(new Date().getFullYear())+"-"+Math.floor(10000+Math.random()*89999);
+var $=function(i){return document.getElementById(i)},T=function(k){return P[lang][k]};
+var P={hi:{ask:"अपनी समस्या बताइए। जैसे: मेरी गली में गड्ढा है।",ward:"आपका वार्ड नंबर क्या है?",loc:"गली, मोहल्ला या पास की कोई जगह बताइए।",dur:"यह समस्या कब से है?",go:"आगे बढ़ें",skip:"पता नहीं",tap:"माइक दबाइए और बोलिए",del:"मिटाइए",cfl:{ward:"वार्ड नंबर",loc:"जगह",dur:"कब से"},nameis:"आपका नाम:",cmic:"🎤 बोलिए: बदलिए या भेजिए",cmdq:"पत्र ठीक लगे तो कहिए: भेजिए। कुछ बदलना हो तो कहिए: बदलिए।",cmdno:"समझ नहीं आया। कृपया कहिए: बदलिए, या भेजिए।",sent:"पत्र तैयार है। खुलने वाली खिड़की में PDF के रूप में सेव करें चुनिए।",chb:"बदलिए",chgq:"क्या बदलना है?",chgl:[["समस्या दोबारा बताइए","c"],["जगह","loc"],["वार्ड","ward"],["कब से","dur"]],back:"पत्र पर वापस जाएँ",nmic:"🎤 बोलकर नाम बताइए",heardn:"नाम लिख दिया गया। गलत हो तो फिर से बोलिए।",durs:[["1 हफ्ता","1 week"],["2 हफ्ते","2 weeks"],["1 महीना","1 month"],["3 महीने","3 months"],["6 महीने","6 months"],["1 साल","12 months"]],novoice:"इस फ़ोन पर हिंदी आवाज़ नहीं मिली, इसलिए सवाल सुनाई नहीं देंगे। आप बोलकर या लिखकर बता सकते हैं।",retry:"आवाज़ साफ़ नहीं आई। कृपया फ़ोन के पास आकर धीरे-धीरे दोबारा बोलिए।",listening:"सुन रहा हूँ…",heard:"लिखा गया। जाँचिए, फिर आगे बढ़ें।",nosr:"इस ब्राउज़र में बोलकर लिखना उपलब्ध नहीं है। कृपया लिखिए।",blocked:"माइक्रोफ़ोन की अनुमति नहीं मिली। कृपया लिखिए।",heardq:"मैंने सुना:",right:"सही है?",yes:"हाँ, सही है",no:"नहीं, दोबारा",lbl:["समस्या","जगह","वार्ड","कब से"],none:"पता नहीं",nm:"आपका नाम",ph:"फोन नंबर",pdf:"PDF डाउनलोड करें (Print → Save as PDF)",rd:"पत्र सुनाइए",re:"नई शिकायत",lnote:"पत्र पर क्लिक करके सीधे बदल भी सकते हैं। पीले हिस्से भरिए। यह सिर्फ़ ड्राफ़्ट है, भेजने से पहले जाँचिए। अधिकारी का पता नमूना है (Demo Nagar)।",multi:"आपने एक से ज़्यादा समस्याएँ बताईं। पहली का पत्र बना है; दूसरी के लिए नई शिकायत करें।",em:"यह आपात स्थिति लगती है। कृपया 112 पर कॉल कीजिए।"},
+en:{ask:"Tell me your problem in your own words. For example: there is a pothole in my street.",ward:"Which ward number?",loc:"Which street, colony or nearby landmark?",dur:"Since when has this problem been there?",go:"Continue",skip:"I do not know",tap:"Tap the mic and speak",del:"Delete",cfl:{ward:"Ward number",loc:"Place",dur:"Since when"},nameis:"Your name:",cmic:"🎤 Say: change or send",cmdq:"If the letter is fine, say: send. To change something, say: change.",cmdno:"I did not understand. Please say: change, or send.",sent:"Your letter is ready. In the window that opens, choose Save as PDF.",chb:"Change",chgq:"What do you want to change?",chgl:[["Describe again","c"],["Place","loc"],["Ward","ward"],["Since when","dur"]],back:"Back to the letter",nmic:"🎤 Say your name",heardn:"Name written. If it is wrong, speak again.",durs:[["1 week","1 week"],["2 weeks","2 weeks"],["1 month","1 month"],["3 months","3 months"],["6 months","6 months"],["1 year","12 months"]],novoice:"No English voice was found on this device, so questions will not be read aloud. You can still speak or type.",retry:"I could not hear you clearly. Please move closer to the phone and say it again slowly.",listening:"Listening…",heard:"Written down. Check it, then continue.",nosr:"Speaking is not available in this browser. Please type.",blocked:"Microphone permission was not given. Please type.",heardq:"I heard:",right:"Is this right?",yes:"Yes, correct",no:"No, again",lbl:["Problem","Place","Ward","Since"],none:"not known",nm:"Your name",ph:"Phone number",pdf:"Download PDF (Print → Save as PDF)",rd:"Read the letter aloud",re:"New complaint",lnote:"You can click the letter to edit it. Fill in the yellow parts. This is only a draft: check it before sending. The officer address is a sample (Demo Nagar).",multi:"You mentioned more than one problem. The letter covers the first; start a new complaint for the next.",em:"This sounds like an emergency. Please call 112."}};
+var KW={pothole:["gadda","gaddha","gadde","pothole","गड्ढ","गढ्ढ","पॉटहोल","पोथोल","पोटहोल"],streetlight:["streetlight","street light","khamba","batti","स्ट्रीट लाइट","स्ट्रीटलाइट","बत्ती","लाइट बंद"],water_supply:["water supply","pani nahi","paani nahi","no water","hand pump","handpump","पानी नहीं","हैंडपंप","वाटर सप्लाई","पानी की सप्लाई","जल आपूर्ति","pani ki supply"],garbage:["kachra","garbage","trash","कचरा","कूड़ा","गार्बेज","कुड़ा"],drainage:["nali","naali","drain","sewer","manhole","नाली","सीवर","मैनहोल","नाला","ड्रेन","ड्रेनेज","गटर","naala","gutter"]};
+var NW={a:1,an:1,one:1,two:2,three:3,four:4,five:5,six:6,ek:1,"do":2,teen:3,char:4,chaar:4,paanch:5,saat:7,das:10,seven:7,eight:8,nine:9,ten:10,eleven:11,twelve:12,chhe:6,chhah:6,aath:8,nau:9,gyarah:11,barah:12,"एक":1,"दो":2,"तीन":3,"चार":4,"पांच":5,"सात":7,"दस":10,"छह":6,"छः":6,"आठ":8,"नौ":9,"ग्यारह":11,"बारह":12};
+var UN={day:"day",days:"day",din:"day","दिन":"day",week:"week",weeks:"week",hafte:"week",hafta:"week","हफ्ते":"week","हफ्ता":"week",month:"month",months:"month",mahine:"month",mahina:"month","महीने":"month","महीना":"month"};
+var PS={ke:1,ki:1,ka:1,ko:1,paas:1,pas:1,mein:1,me:1,se:1,wala:1,wali:1,ward:1,par:1,pe:1,tak:1,ghar:1,house:1,on:1,the:1,in:1,at:1,of:1,near:1,a:1,an:1,my:1,our:1,this:1,that:1,and:1,to:1,from:1,is:1,are:1,has:1,have:1,by:1,for:1,with:1,same:1,main:1,whole:1,entire:1,bad:1,broken:1,old:1,new:1,big:1,small:1,long:1,next:1,front:1,side:1},DV="\u0900-\u097F",norm=function(s){return s.replace(/[०-९]/g,function(c){return "०१२३४५६७८९".indexOf(c)})};
+function issues(t){var l=norm(t).toLowerCase(),h=[];for(var k in KW){var m=1e9;KW[k].forEach(function(w){var i=l.indexOf(w);if(i>=0&&i<m)m=i});if(m<1e9)h.push([k,m])}h.sort(function(a,b){return a[1]-b[1]});return h.length?h.map(function(x){return x[0]}):["other"]}
+function wardOf(t){var m,s=norm(t),re=/(?:ward|वार्ड)\s*(?:no\.?|number|नंबर|नं\.?)?\s*[:\-]?\s*(?:is\s+|hai\s+|है\s+)?(\d{1,3}|[A-Za-z]+|[\u0900-\u097F]+)/gi;while((m=re.exec(s))){var k=m[1].toLowerCase(),n=/^\d+$/.test(k)?+k:(k==="a"||k==="an"?0:NW[k]);if(n)return"Ward "+n}return null}
+function durOf(t){t=norm(t);var re=new RegExp("(?<![\\w"+DV+"])(\\d+|[A-Za-z]+|["+DV+"]+)\\s+(days?|din|weeks?|hafte|hafta|months?|mahine|mahina|दिन|हफ्ते|हफ्ता|महीने|महीना)(?![\\w"+DV+"])","gi"),o=[],m;while((m=re.exec(t))){var k=m[1].toLowerCase(),n=/^\d+$/.test(k)?+k:NW[k];if(!n)continue;o.push(n+" "+UN[m[2].toLowerCase()]+(n>1?"s":""))}var s=t.match(/since last [a-z]+/i);if(s)o.push(s[0]);return o.join("; ")||null}
+function placeOf(t){var o=[],m,a=/\b((?:[A-Za-z]+\s+){1,3}(?:Road|Marg|Colony|Nagar|Chowk|Chauraha|Apartments|Mandir|Street))\b/gi,b=new RegExp("(["+DV+"]+\\s(?:चौक|चौराहे|चौराहा|नगर|कॉलोनी|मार्ग|रोड))","g");while((m=a.exec(t))){var w=m[1].split(/\s+/),sf=w.pop();while(w.length&&PS[w[0].toLowerCase()])w.shift();if(w.length&&!w.some(function(x){return PS[x.toLowerCase()]}))o.push(w.concat(sf).map(function(x){return x[0].toUpperCase()+x.slice(1).toLowerCase()}).join(" "))}while((m=b.exec(t)))o.push(m[1]);return o.filter(function(x,i){return o.indexOf(x)===i}).join(", ")||null}
+function sev(t){var l=norm(t).toLowerCase(),c=[];if(/(bachcha|bachche|child|kid|बच्चा|बच्चे)/.test(l)&&/(gir|fell|fall|गिर)/.test(l))c.push("child");if(/(accident|एक्सीडेंट|दुर्घटना)/.test(l))c.push("accident");if(/(बुजुर्ग|elderly|bujurg)/.test(l))c.push("elderly");if(/(dark|andhera|अँधेरा|अंधेरा|unsafe)/.test(l))c.push("dark");if(/(badbu|बदबू|smell|makkhi|मक्खी|machhar|मच्छर)/.test(l))c.push("smell");if(/(manhole|मैनहोल)/.test(l))c.push("manhole");return c}
+function extract(t){return{text:t,is:issues(t),ward:wardOf(t),loc:placeOf(t),dur:durOf(t),sev:sev(t)}}
+var IE={pothole:"potholes on the road",streetlight:"a problem with the street light",water_supply:"a problem with the water supply",garbage:"uncollected garbage",drainage:"a drainage problem",other:"a civic problem"};
+var IH={pothole:"सड़क पर गड्ढों",streetlight:"स्ट्रीट लाइट",water_supply:"पेयजल आपूर्ति",garbage:"कचरा न उठाए जाने",drainage:"नाली/सीवर",other:"नागरिक"};
+var SE={child:"A child fell here recently, which shows the serious risk to safety.",accident:"An accident has already occurred because of this problem.",elderly:"Elderly residents are facing serious difficulty.",dark:"The area remains dark and unsafe at night.",smell:"This is creating unhygienic conditions and a risk to public health.",manhole:"An open manhole is dangerous for pedestrians, children and animals."};
+var SH={child:"हाल ही में यहाँ एक बच्चा गिर गया, जो सुरक्षा के लिए गंभीर खतरा है।",accident:"इस समस्या के कारण पहले ही दुर्घटना हो चुकी है।",elderly:"घर में बुजुर्ग हैं, जिन्हें गंभीर कठिनाई हो रही है।",dark:"यह क्षेत्र रात में अँधेरा और असुरक्षित रहता है।",smell:"इससे अस्वच्छता और स्वास्थ्य को खतरा है।",manhole:"खुला मैनहोल राहगीरों, बच्चों और पशुओं के लिए खतरनाक है।"};
+var RT=JSON.parse($("routes").textContent);try{fetch("routes.json").then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&j.routes)RT=j}).catch(function(){})}catch(e){}
+function durHi(d){var m=d.match(/^(\d+) (day|week|month)s?$/);return m?m[1]+" "+{day:"दिन",week:"हफ्ते",month:"महीने"}[m[2]]+" से":d}
+function voiceFor(l){var vs=[],b=null,p=l==="hi"?"hi":"en";try{vs=speechSynthesis.getVoices()||[]}catch(e){}vs.forEach(function(v){var c=(v.lang||"").toLowerCase().replace("_","-");if(c.indexOf(p)===0&&(!b||c===p+"-in"))b=v});return b}
+function hasVoice(l){var n=0;try{n=speechSynthesis.getVoices().length}catch(e){}return n?!!voiceFor(l):null}
+function utt(t,l){var u=new SpeechSynthesisUtterance(t),v=voiceFor(l);u.lang=l==="hi"?"hi-IN":"en-IN";if(v)u.voice=v;return u}
+function say(t,l,cb){try{var s=window.speechSynthesis;l=l||lang;if(!s||hasVoice(l)===false){if(cb)cb();return}var tok=++sayTok,parts=t.match(/[^.।!?\n]+[.।!?]*/g)||[t],us=parts.map(function(p){return utt(p.trim(),l)}).filter(function(u){return u.text});if(!us.length){if(cb)cb();return}us.forEach(function(u,i){u.onend=u.onerror=function(){if(i===us.length-1&&cb&&tok===sayTok)cb()}});if(s.speaking||s.pending){s.cancel();lastCancel=Date.now()}var go=function(){if(tok===sayTok)us.forEach(function(u){s.speak(u)})};if(Date.now()-lastCancel<150)setTimeout(go,120);else go()}catch(e){if(cb)cb()}}
+function sayLang(){try{var s=window.speechSynthesis;s.cancel();lastCancel=Date.now();setTimeout(function(){s.speak(utt("कृपया अपनी भाषा चुनिए। हिंदी के लिए, पहला लाल बटन दबाइए।","hi"));s.speak(utt("Please choose your language. For English, press the second red button.","en"))},120)}catch(e){}}
+try{speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=function(){}}catch(e){}
+function stopRec(){var r=rec;if(!r)return;rec=null;r.onend=null;r.onresult=null;r.onerror=null;try{r.abort()}catch(e){}$("mic").classList.remove("on")}
+function show(id){["s-lang","s-in","s-ok","s-cf","s-chg","s-let"].forEach(function(s){$(s).hidden=s!==id});stopRec();sayTok++;window.scrollTo(0,0);try{speechSynthesis.cancel();lastCancel=Date.now()}catch(e){}var q=$(id).querySelector(".q");if(q){q.tabIndex=-1;q.focus({preventScroll:true})}}
+function setLang(l){lang=l;document.documentElement.lang=l;fails=0;D=null;Q=[];changing=false;cfDone={};ref="AP-"+new Date().getFullYear()+"-"+Math.floor(10000+Math.random()*89999);ask("c");if(hasVoice(l)===false)$("st").textContent=T("novoice")}
+function ask(m){mode=m;var q=m==="c"?T("ask"):T(m);$("q").textContent=q;$("ans").value=m==="c"&&D?D.text:"";$("st").textContent="";$("go").textContent=T("go");$("skip").hidden=m==="c";$("skip").textContent=T("skip");$("samples").hidden=m!=="c";$("miclbl").textContent=T("tap");var w=m==="ward",d=m==="dur",a=$("ans");a.readOnly=w;a.classList.toggle("big",w);a.rows=w?1:3;$("pad").hidden=!w;$("durs").hidden=!d;if(w)mkpad("pad","ans",3);if(d)mkdurs();show("s-in");say(q)}
+function mkpad(id,tid,max){var h="";"123456789".split("").forEach(function(k){h+='<button class="btn" onclick="pk(\''+tid+'\',\''+k+'\','+max+')">'+k+'</button>'});h+='<button class="btn" aria-label="'+T("del")+'" onclick="pk(\''+tid+'\',\'x\','+max+')">⌫</button><button class="btn" onclick="pk(\''+tid+'\',\'0\','+max+')">0</button>';$(id).innerHTML=h}
+function pk(tid,k,max){var e=$(tid),v=/^\d*$/.test(e.value)?e.value:"";v=k==="x"?v.slice(0,-1):(v.length<max?v+k:v);e.value=v;if(tid==="ph")render();else $("st").textContent=""}
+function mkdurs(){$("durs").innerHTML=T("durs").map(function(x,i){return '<button class="btn" onclick="pickDur('+i+')">'+x[0]+'</button>'}).join("")}
+function pickDur(i){fill("dur",T("durs")[i][1]);next()}
+function dictate(id){var SR=window.SpeechRecognition||window.webkitSpeechRecognition,st=$("dst");if(rec){rec.stop();return}if(!SR){st.textContent=T("nosr");return}var r=rec=new SR(),got="",bad="";r.lang=lang==="hi"?"hi-IN":"en-IN";r.interimResults=true;r.onstart=function(){st.textContent=T("listening")};r.onresult=function(e){got="";for(var i=0;i<e.results.length;i++)got+=e.results[i][0].transcript;$(id).value=got.replace(/[.।]+$/,"");render()};r.onerror=function(e){bad=e.error};r.onend=function(){rec=null;st.textContent=bad==="not-allowed"||bad==="service-not-allowed"?T("blocked"):got.trim().length<2?T("retry"):T("heardn");if(got.trim().length<2){say(T("retry"))}else if(bad!=="not-allowed")say(T("nameis")+" "+$(id).value+". "+T("right"))};try{r.start()}catch(e){rec=null;st.textContent=T("nosr")}}
+function sample(b){$("ans").value=b.textContent;$("st").textContent=T("heard")}
+function listen(){var SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(rec){rec.stop();return}if(!SR){$("st").textContent=T("nosr");return}
+rec=new SR();var pl=lang==="hi"?"hi-IN":"en-IN";rec.lang=fails%2===1?(pl==="hi-IN"?"en-IN":"hi-IN"):pl;rec.interimResults=true;var got="",bad="",conf=[];
+rec.onstart=function(){$("mic").classList.add("on");$("st").textContent=T("listening")};
+rec.onresult=function(e){got="";conf=[];for(var i=0;i<e.results.length;i++){var a=e.results[i][0];got+=a.transcript;if(e.results[i].isFinal&&a.confidence>0)conf.push(a.confidence)}$("ans").value=got};
+rec.onerror=function(e){bad=e.error};
+rec.onend=function(){$("mic").classList.remove("on");rec=null;if(bad==="not-allowed"||bad==="service-not-allowed"){$("st").textContent=T("blocked");return}var av=conf.length?conf.reduce(function(a,b){return a+b},0)/conf.length:1;if(got.trim().length<3||av<.55||bad==="no-speech"||bad==="audio-capture"){fails++;$("ans").value="";$("st").textContent=T("retry");say(T("retry"))}else{fails=0;$("st").textContent=T("heard")}};
+try{rec.start()}catch(e){rec=null;$("st").textContent=T("nosr")}}
+function submitAns(){var t=$("ans").value.trim();if(mode==="c"){if(t.length<4){$("st").textContent=T("retry");say(T("retry"));return}var o=D;D=extract(t);cfDone={};if(changing&&o)["ward","loc","dur"].forEach(function(k){if(!D[k])D[k]=o[k]});review()}else{fill(mode,t);next()}}
+function skip(){next()}
+function fill(f,t){if(!t)return;cfDone[f]=0;if(f==="ward")D.ward=/^\d+$/.test(t)?"Ward "+t:(wardOf(t)||t);else if(f==="loc")D.loc=t;else D.dur=durOf(t)||t}
+function next(){if(!Q.length)return startConfirm();ask(Q.shift())}
+function startConfirm(){var f=["ward","loc","dur"].filter(function(k){return D[k]&&!cfDone[k]});if(!f.length)return showLetter();cfAsk(f[0])}
+function cfAsk(f){CF=f;var v=D[f],hi=lang==="hi",sp;if(hi&&f==="ward")v=v.replace("Ward","वार्ड");if(hi&&f==="dur")v=durHi(v);sp=v;if(f==="ward"){var dg=(D.ward.match(/\d+/)||[""])[0];if(dg.length>1)sp+=" ("+dg.split("").join(", ")+")"}$("cfl").textContent=T("cfl")[f];$("cfv").textContent=v;$("cfq").textContent=T("right");$("cfy").textContent=T("yes");$("cfn").textContent=T("no");show("s-cf");say(T("cfl")[f]+": "+sp+". "+T("right"))}
+function cfYes(){cfDone[CF]=1;startConfirm()}
+function cfNo(){var f=CF;D[f]=null;cfDone[f]=0;Q=[];ask(f)}
+function review(){var i=D.is[0],hi=lang==="hi",issue=hi?IH[i]+" की समस्या":IE[i],L=T("lbl"),v=[issue,D.loc,D.ward,D.dur];
+$("sum").innerHTML=L.map(function(l,k){return "<dt>"+l+"</dt><dd>"+esc(v[k]||T("none"))+"</dd>"}).join("");
+$("okq").textContent=T("heardq")+" "+T("right");$("yes").textContent=T("yes");$("no").textContent=T("no");
+var em=/\b(fire|aag|emergency|ambulance)\b|आग|आपातकाल/i.test(D.text);$("em").hidden=!em;$("em").textContent=T("em");
+show("s-ok");say((em?T("em")+" ":"")+T("heardq")+" "+issue+(D.loc?", "+D.loc:"")+(D.ward?", "+D.ward:"")+(D.dur?", "+D.dur:"")+". "+T("right"))}
+function yes(){Q=[];if(!D.ward)Q.push("ward");if(!D.loc)Q.push("loc");if(!D.dur)Q.push("dur");next()}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}
+function blocks(){var d=D,L=lang,hi=L==="hi",i=d.is[0],r=RT.routes[i]||RT.routes.other,dt=new Date().toLocaleDateString(hi?"hi-IN":"en-IN",{day:"numeric",month:"long",year:"numeric"}),
+nm=$("nm").value.trim()||(hi?"[आवेदक का नाम]":"[Applicant name]"),ph=$("ph").value.trim()||(hi?"[फोन नंबर]":"[Phone number]"),
+pl=d.loc||(hi?"[स्थान का विवरण]":"[location details]"),w=d.ward?(hi?d.ward.replace("Ward","वार्ड"):d.ward):(hi?"[वार्ड संख्या]":"[ward number]"),
+sv=d.sev.map(function(c){return(hi?SH:SE)[c]}).join(" ")||(hi?"इससे निवासियों को असुविधा और जोखिम हो रहा है।":"This is causing inconvenience and risk to residents."),
+to=hi?r.officer_hi+"\n"+r.dept_hi+"\n"+r.office_hi+", "+RT.city_hi:r.officer+"\n"+r.dept+"\n"+r.office+", "+RT.city;
+if(hi)return["Ref: "+ref+"\nदिनांक: "+dt,"सेवा में,\n"+to,"विषय: "+pl+" में "+IH[i]+" की समस्या के संबंध में।","महोदय/महोदया,",pl+" ("+w+") में "+IH[i]+" की समस्या है"+(d.dur?", जो "+durHi(d.dur)+" बनी हुई है":"")+"। इस पत्र के माध्यम से आपका ध्यान इस ओर आकर्षित किया जाता है।",sv,"अतः आपसे विनम्र निवेदन है कि इस समस्या का समाधान 15 दिनों के भीतर करवाने की कृपा करें। आवश्यकता होने पर मैं अन्य जानकारी देने के लिए तैयार हूँ। धन्यवाद।","भवदीय,\n"+nm+"\n"+ph,"Draft prepared with Awaaz Patra"];
+return["Ref: "+ref+"\nDate: "+dt,"To,\n"+to,"Subject: Complaint regarding "+IE[i]+" at "+pl,"Respected Sir/Madam,","I am a resident of "+pl+" ("+w+"). I am writing to bring to your attention "+IE[i]+" in this area"+(d.dur?", which has continued "+(/^since/.test(d.dur)?d.dur:"for "+d.dur):"")+".",sv,"I therefore request you to kindly arrange for this problem to be resolved within 15 days. I will be happy to provide further details if needed. Thank you.","Yours faithfully,\n"+nm+"\n"+ph,"Draft prepared with Awaaz Patra"]}
+function render(){$("letter").innerHTML=blocks().map(function(b){return "<p>"+esc(b).replace(/\n/g,"<br>").replace(/\[[^\]]+\]/g,function(m){return "<mark>"+m+"</mark>"})+"</p>"}).join("")}
+function spoken(){return blocks().slice(2,8).join(". ").replace(/[\[\]]/g,"")}
+function readBack(){say(spoken()+". "+T("cmdq"),null,function(){cmdListen(true)})}
+function cmdListen(auto){var SR=window.SpeechRecognition||window.webkitSpeechRecognition,st=$("cst");if(rec){stopRec();st.textContent="";return}if(!SR){if(!auto)st.textContent=T("nosr");return}var r=rec=new SR(),got="",bad="";r.lang=lang==="hi"?"hi-IN":"en-IN";r.onstart=function(){st.textContent=T("listening")};r.onresult=function(e){got="";for(var i=0;i<e.results.length;i++)got+=e.results[i][0].transcript};r.onerror=function(e){bad=e.error};r.onend=function(){rec=null;st.textContent="";if(bad==="not-allowed"||bad==="service-not-allowed"){if(!auto)st.textContent=T("blocked");return}if(got.trim().length<2){if(!auto)st.textContent=T("cmdno");return}onCmd(got)};try{r.start()}catch(e){rec=null}}
+function onCmd(t){var l=norm(t).toLowerCase();if(/(change|badl|badal|edit|correct|बदल|चेंज|सुधार|ठीक कर)/.test(l))doChange();else if(/(send|bhej|bhez|submit|pdf|download|भेज|सेंड|डाउनलोड)/.test(l))doSend();else{$("cst").textContent=T("cmdno");if(++cf<3)say(T("cmdno"),null,function(){cmdListen(true)})}}
+function doSend(){stopRec();$("cst").textContent=T("sent");say(T("sent"),null,function(){window.print()})}
+function doChange(){stopRec();$("chq").textContent=T("chgq");$("chl").innerHTML=T("chgl").map(function(x){return '<button class="btn red" onclick="chg(\''+x[1]+'\')">'+x[0]+'</button>'}).join("");$("chback").textContent=T("back");show("s-chg");say(T("chgq"))}
+function chg(f){Q=[];changing=true;if(f==="c")cfDone={};else cfDone[f]=0;ask(f)}
+function showLetter(){["nm","ph","pdf","rd","re"].forEach(function(k){var e=$(k==="nm"||k==="ph"?k+"l":k);if(e)e.textContent=T(k)});$("nmic").textContent=T("nmic");$("cmic").textContent=T("cmic");$("chb").textContent=T("chb");$("cst").textContent="";$("dst").textContent="";mkpad("padp","ph",10);$("ln").textContent=T("lnote")+(D.is.length>1?" "+T("multi"):"");render();changing=false;cf=0;show("s-let");readBack()}
+</script></body></html>
